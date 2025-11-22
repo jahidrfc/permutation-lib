@@ -1,0 +1,12 @@
+{
+  "name": "permutation-lib",
+  "version": "1.0.0",
+  "description": "This is an **experimental permutation library** written in TypeScript, intended to be published later as an npm package.  \r ⚠️ **Disclaimer:** The current implementation is incomplete and may be broken or not work as intended. The goal is to refine and stabilize it over time.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
